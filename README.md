@@ -626,7 +626,7 @@ The screenshots below demonstrate the main features and pages of the Velora Car 
 
 ## 👨‍💻 Author
 
-**Aman Attar**
+**Manesh Vedpathak**
 
 **Java Full Stack Developer**
 
