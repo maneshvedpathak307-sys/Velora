@@ -354,7 +354,7 @@ export default function Home() {
             <footer className="home-footer">
 
                 <span className="footer-credit">
-                    Project Developed by Aman Attar
+                    Project Developed by Manesh Vedpathak
                 </span>
 
             </footer>
