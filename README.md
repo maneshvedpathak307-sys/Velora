@@ -6,6 +6,12 @@ Velora makes car rental convenient. Customers can browse available cars, view ve
 
 ---
 
+## 🌐 Live Project
+
+[Velora](https://mv-velora.vercel.app)
+
+---
+
 ## 🚀 Project Overview
 
 Velora provides a platform for customers to rent cars online through a responsive web interface.
