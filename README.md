@@ -8,7 +8,7 @@ Velora makes car rental convenient. Customers can browse available cars, view ve
 
 ## 🌐 Live Project
 
-[Velora](https://mv-velora.vercel.app)
+[Velora](https://mv-carrental.vercel.app)
 
 ---
 
